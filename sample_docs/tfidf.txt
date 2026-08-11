@@ -1,0 +1,5 @@
+TF-IDF stands for term frequency, inverse document frequency. It is a
+numerical statistic that reflects how important a term is to a document
+within a collection or corpus. The term frequency component rewards terms
+that appear often in a document, while the inverse document frequency
+component penalizes terms that appear in many documents across the corpus.

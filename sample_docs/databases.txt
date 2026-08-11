@@ -1,0 +1,4 @@
+Databases store structured data and support queries through indexes such
+as B-trees and hash indexes. Unlike a search engine index, a database
+index is usually optimized for exact match or range queries rather than
+ranked relevance across free text.

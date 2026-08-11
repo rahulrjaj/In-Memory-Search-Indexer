@@ -1,0 +1,4 @@
+Distributed systems spread data and computation across many servers to
+achieve scalability and fault tolerance. Techniques such as sharding,
+replication, and consistent hashing help distributed databases and search
+clusters handle growing amounts of data without a single point of failure.

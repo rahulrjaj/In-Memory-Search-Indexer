@@ -1,0 +1,4 @@
+Caching stores frequently accessed data in fast memory to reduce latency
+and load on backend systems. A well designed cache can dramatically
+improve the performance of a search engine or database by avoiding
+repeated expensive lookups for the same query or document.

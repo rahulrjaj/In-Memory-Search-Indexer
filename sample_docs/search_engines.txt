@@ -1,0 +1,5 @@
+Search engines index large collections of documents so that users can
+quickly find relevant information. At the core of most search engines is
+an inverted index, a data structure that maps each term to the list of
+documents containing it. This makes lookups extremely fast compared to
+scanning every document for every query.

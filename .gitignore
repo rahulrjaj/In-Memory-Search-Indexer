@@ -1,0 +1,11 @@
+# Build artifacts
+search_indexer
+search_indexer.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+.vscode/
+.vs/
+out/
+build/
